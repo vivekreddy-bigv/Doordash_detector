@@ -1,0 +1,7 @@
+# Dataset for the DoorDash shelf detector
+path: data            # relative to this repo folder
+train: train/images   # 4,613 images, 141,569 boxes
+val: val_n/images     # core validation set: 444 images, 11,868 boxes (forScoreBoost images, labels corrected against D-FINE, duplicates removed)
+
+nc: 4
+names: ['no_object', 'object', 'tag', 'product_label']
